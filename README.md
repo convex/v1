@@ -8,7 +8,7 @@
     <br />
     <br />
     <a href="https://convex-v1.run"><strong>Website</strong></a> ·
-    <a href="https://github.com/get-convex/v1/issues"><strong>Issues</strong></a> ·
+    <a href="https://github.com/convex/v1/issues"><strong>Issues</strong></a> ·
     <a href="#whats-included"><strong>What's included</strong></a> ·
     <a href="#prerequisites"><strong>Prerequisites</strong></a> ·
     <a href="#getting-started"><strong>Getting Started</strong></a> ·
@@ -109,7 +109,7 @@ If you prefer to set up the project manually, follow these steps:
 
 1. Clone the repository:
    ```bash
-   bunx degit get-convex/v1 v1
+   bunx degit convex/v1 v1
    cd v1
    ```
 
